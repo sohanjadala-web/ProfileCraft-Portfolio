@@ -1,0 +1,717 @@
+<!-- CO1: Internet Fundamentals - HTML Document Structure & Content -->
+<!-- CO5: SEO - Meta tags for SEO-friendly pages -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- CO1: HTML Document Structure - Meta charset & viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CO1: HTML Document Structure - Title Tag -->
+    <title>ProfileCraft</title>
+
+    <!-- CO1: Links - External CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- CO1: HTML Document Structure - Page 1: Login Section -->
+    <!-- CO2: Semantic & Structured Content - Semantic section element -->
+    <section id="loginPage" class="page active">
+        <div class="login-container">
+            <!-- CO2: Comprehensive CSS Layouts - Two-column Grid Layout (Left: Hero) -->
+            <div class="hero">
+                <div class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span class="logo-text">ProfileCraft</span>
+                </div>
+                <h1>Build Your <span class="highlight">Dream<br>Portfolio</span> in Minutes</h1>
+                <p>
+                    AI-powered portfolio builder for developers, designers &amp; creatives.
+                    Create, customize, and publish your professional presence instantly.
+                </p>
+            </div>
+
+            <!-- CO2: HTML Forms & Input Handling - Login Card (Right Column) -->
+            <div class="login-card">
+                <div class="tabs">
+                    <button class="tab active">Sign In</button>
+                    <button class="tab">Sign Up</button>
+                </div>
+
+                <!-- CO2: Forms & Input Handling - Form elements, Input types, Labels -->
+                <div class="login-form">
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <!-- CO2: Advanced input attributes - type='email' with placeholder -->
+                        <input type="email" placeholder="alex@example.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <!-- CO2: Advanced input attributes - type='password' with toggle -->
+                        <div class="password-wrapper">
+                            <input type="password" placeholder="••••••••">
+                            <span class="toggle-password">👁️</span>
+                        </div>
+                    </div>
+
+                    <div class="forgot-link">
+                        <a href="#">Forgot password?</a>
+                    </div>
+
+                    <!-- CO4: DOM & Events - onclick event handler for navigation -->
+                    <button class="btn-primary" onclick="goRole()">Sign In</button>
+
+                    <div class="divider">
+                        <span>or continue with</span>
+                    </div>
+
+                    <!-- CO5: API Integration - Social login buttons (Google, GitHub) -->
+                    <div class="social-login">
+                        <button class="btn-social">
+                            <img src="https://www.google.com/favicon.ico" alt="Google"> Google
+                        </button>
+                        <button class="btn-social">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"
+                                style="margin-right:6px">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.87 10.94c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.09-.12-.3-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.75.11 3.05.74.8 1.18 1.83 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                            </svg> GitHub
+                        </button>
+                    </div>
+
+                    <div class="footer-link">
+                        Don't have an account? <a href="#">Sign up free</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CO1: HTML Document Structure - Page 2: Role Selection -->
+    <!-- CO2: Semantic & Structured Content - Role cards with accessibility -->
+    <section id="rolePage" class="page">
+        <div class="selection-container">
+            <div class="page-header">
+                <div class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span class="logo-text">ProfileCraft</span>
+                </div>
+
+                <div class="stepper">
+                    <div class="step active">
+                        <span class="step-num">1</span>
+                        <span class="step-label">Role</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">2</span>
+                        <span class="step-label">Template</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">3</span>
+                        <span class="step-label">Editor</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">4</span>
+                        <span class="step-label">Publish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-center">
+                <h1>What Best Describes <span class="highlight">You?</span></h1>
+                <p>Choose your professional role to get personalized templates and AI-powered guidance tailored just for
+                    you.</p>
+            </div>
+
+            <!-- CO2: Comprehensive CSS Layouts - CSS Grid for role cards -->
+            <div class="roles-grid">
+                <!-- CO4: DOM & Events - onclick event for role selection -->
+                <div class="role-card glass" onclick="selectRole('Student')">
+                    <div class="role-icon-box">🎓</div>
+                    <span class="role-category">ACADEMIC</span>
+                    <h3>Student</h3>
+                    <p>Showcase academic projects, internships, and extracurricular achievements.</p>
+                </div>
+
+                <div class="role-card glass" onclick="selectRole('Software Developer')">
+                    <div class="role-icon-box">&lt;/&gt;</div>
+                    <span class="role-category">ENGINEERING</span>
+                    <h3>Software Developer</h3>
+                    <p>Highlight your tech stack, open-source contributions, and engineering projects.</p>
+                </div>
+
+                <div class="role-card glass" onclick="selectRole('Web Developer')">
+                    <div class="role-icon-box">🌐</div>
+                    <span class="role-category">WEB</span>
+                    <h3>Web Developer</h3>
+                    <p>Display your web projects, frameworks mastered, and front-end/back-end expertise.</p>
+                </div>
+
+                <div class="role-card glass" onclick="selectRole('UI/UX Designer')">
+                    <div class="role-icon-box">🎨</div>
+                    <span class="role-category">DESIGN</span>
+                    <h3>UI/UX Designer</h3>
+                    <p>Present your design process, case studies, and stunning visual work.</p>
+                </div>
+
+                <div class="role-card glass" onclick="selectRole('Data Analyst')">
+                    <div class="role-icon-box">📊</div>
+                    <span class="role-category">ANALYTICS</span>
+                    <h3>Data Analyst</h3>
+                    <p>Showcase dashboards, data stories, insights, and analytical methodologies.</p>
+                </div>
+
+                <div class="role-card glass" onclick="selectRole('Freelancer')">
+                    <div class="role-icon-box">💼</div>
+                    <span class="role-category">BUSINESS</span>
+                    <h3>Freelancer</h3>
+                    <p>Build trust with clients through testimonials, service packages, and case studies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CO1: HTML Document Structure - Page 3: Template Selection -->
+    <!-- CO2: Comprehensive CSS Layouts - CSS Grid template gallery -->
+    <section id="templatePage" class="page">
+        <div class="selection-container">
+            <div class="page-header">
+                <div class="logo">
+                    <div class="logo-icon">⚡</div>
+                    <span class="logo-text">ProfileCraft</span>
+                </div>
+
+                <div class="stepper">
+                    <div class="step completed">
+                        <span class="step-num">✓</span>
+                        <span class="step-label">Role</span>
+                    </div>
+                    <div class="step-line active"></div>
+                    <div class="step active">
+                        <span class="step-num">2</span>
+                        <span class="step-label">Template</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">3</span>
+                        <span class="step-label">Editor</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">4</span>
+                        <span class="step-label">Publish</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-center">
+                <h1>Choose Your <span class="highlight">Template</span></h1>
+                <p>Handcrafted templates optimized for your role. Each one is fully customizable.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Minimal</button>
+                <button class="filter-btn">Creative</button>
+                <button class="filter-btn">Professional</button>
+                <button class="filter-btn">Futuristic</button>
+                <button class="filter-btn">Modern</button>
+            </div>
+
+            <div class="templates-grid">
+                <!-- CO4: DOM & Events - Template card click handlers -->
+                <div class="template-card glass" onclick="chooseTemplate('Digital Sparkle')">
+                    <div class="template-preview"
+                        style="background: radial-gradient(circle at center, #1e293b, #020617);">
+                        <div class="preview-inner" style="border-color: var(--primary);">
+                            <div class="preview-circle"
+                                style="background: var(--primary); box-shadow: 0 0 10px var(--primary);"></div>
+                            <div class="preview-lines">
+                                <div class="line sm" style="background: var(--primary)"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block glass" style="border-color: var(--primary)"></div>
+                                <div class="block glass"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Digital Sparkle</h3>
+                            <span class="card-badge"
+                                style="color: #06b6d4; background: rgba(6, 182, 212, 0.1);">Premium</span>
+                        </div>
+                        <p>Modern, high-contrast dark theme with cyan accents and glassmorphism cards.</p>
+                        <div class="tags">
+                            <span>Dark</span>
+                            <span>Modern</span>
+                            <span>Cyan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-card glass" onclick="chooseTemplate('Midnight Minimal')">
+                    <div class="template-preview" style="background: #1e293b;">
+                        <div class="preview-inner">
+                            <div class="preview-circle" style="background: #0ea5e9;"></div>
+                            <div class="preview-lines">
+                                <div class="line sm"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block" style="background: #0ea5e9;"></div>
+                                <div class="block"></div>
+                                <div class="block"></div>
+                            </div>
+                            <div class="preview-footer">
+                                <div class="footer-btn" style="background: #0ea5e9;"></div>
+                                <div class="footer-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Midnight Minimal</h3>
+                            <span class="card-badge" style="color: #0ea5e9; background: #f0f9ff;">Minimal</span>
+                        </div>
+                        <p>Clean, distraction-free dark layout that lets your work speak for itself.</p>
+                        <div class="tags">
+                            <span>Dark</span>
+                            <span>Clean</span>
+                            <span>Modern</span>
+                        </div>
+                        <div class="card-stats">
+                            <span class="rating">⭐ 4.9</span>
+                            <span class="usage">(12.4K)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-card" onclick="chooseTemplate('Bold Creative')">
+                    <div class="template-preview" style="background: #831843;">
+                        <div class="preview-inner">
+                            <div class="preview-circle" style="background: #ec4899;"></div>
+                            <div class="preview-lines">
+                                <div class="line sm"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block" style="background: #ec4899;"></div>
+                                <div class="block"></div>
+                                <div class="block"></div>
+                            </div>
+                            <div class="preview-footer">
+                                <div class="footer-btn" style="background: #ec4899;"></div>
+                                <div class="footer-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Bold Creative</h3>
+                            <span class="card-badge" style="color: #ec4899; background: #fdf2f8;">Creative</span>
+                        </div>
+                        <p>Vibrant gradients and dynamic layouts for creative professionals who stand out.</p>
+                        <div class="tags">
+                            <span>Colorful</span>
+                            <span>Bold</span>
+                            <span>Creative</span>
+                        </div>
+                        <div class="card-stats">
+                            <span class="rating">⭐ 4.8</span>
+                            <span class="usage">(9.1K)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-card" onclick="chooseTemplate('Executive Pro')">
+                    <div class="template-preview" style="background: #1e3a8a;">
+                        <div class="preview-inner">
+                            <div class="preview-circle" style="background: #3b82f6;"></div>
+                            <div class="preview-lines">
+                                <div class="line sm"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block" style="background: #3b82f6;"></div>
+                                <div class="block"></div>
+                                <div class="block"></div>
+                            </div>
+                            <div class="preview-footer">
+                                <div class="footer-btn" style="background: #3b82f6;"></div>
+                                <div class="footer-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Executive Pro</h3>
+                            <span class="card-badge" style="color: #3b82f6; background: #eff6ff;">Professional</span>
+                        </div>
+                        <p>Corporate-grade layout with structured sections for seasoned professionals.</p>
+                        <div class="tags">
+                            <span>Corporate</span>
+                            <span>Structured</span>
+                            <span>Trustworthy</span>
+                        </div>
+                        <div class="card-stats">
+                            <span class="rating">⭐ 4.9</span>
+                            <span class="usage">(18.2K)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-card" onclick="chooseTemplate('Neon Horizon')">
+                    <div class="template-preview" style="background: #064e3b;">
+                        <div class="preview-inner">
+                            <div class="preview-circle" style="background: #10b981;"></div>
+                            <div class="preview-lines">
+                                <div class="line sm"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block" style="background: #10b981;"></div>
+                                <div class="block"></div>
+                                <div class="block"></div>
+                            </div>
+                            <div class="preview-footer">
+                                <div class="footer-btn" style="background: #10b981;"></div>
+                                <div class="footer-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Neon Horizon</h3>
+                            <span class="card-badge" style="color: #10b981; background: #ecfdf5;">Futuristic</span>
+                        </div>
+                        <p>Cyberpunk-inspired neon aesthetics with cutting-edge animations.</p>
+                        <div class="tags">
+                            <span>Neon</span>
+                            <span>Animated</span>
+                            <span>Tech</span>
+                        </div>
+                        <div class="card-stats">
+                            <span class="rating">⭐ 4.7</span>
+                            <span class="usage">(7.8K)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-card" onclick="chooseTemplate('Visual Studio')">
+                    <div class="template-preview" style="background: #44403c;">
+                        <div class="preview-inner">
+                            <div class="preview-circle" style="background: #d97706;"></div>
+                            <div class="preview-lines">
+                                <div class="line sm"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block" style="background: #d97706;"></div>
+                                <div class="block"></div>
+                                <div class="block"></div>
+                            </div>
+                            <div class="preview-footer">
+                                <div class="footer-btn" style="background: #d97706;"></div>
+                                <div class="footer-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Visual Studio</h3>
+                            <span class="card-badge" style="color: #d97706; background: #fffbeb;">Creative</span>
+                        </div>
+                        <p>Immersive full-screen gallery layout perfect for visual storytellers.</p>
+                        <div class="tags">
+                            <span>Gallery</span>
+                            <span>Immersive</span>
+                            <span>Visual</span>
+                        </div>
+                        <div class="card-stats">
+                            <span class="rating">⭐ 4.8</span>
+                            <span class="usage">(5.6K)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-card" onclick="chooseTemplate('Analyst Edge')">
+                    <div class="template-preview"
+                        style="background: #064e3b; filter: drop-shadow(0 0 10px rgba(0,0,0,0.1)); opacity: 0.9;">
+                        <div class="preview-inner">
+                            <div class="preview-circle" style="background: #059669;"></div>
+                            <div class="preview-lines">
+                                <div class="line sm"></div>
+                                <div class="line md"></div>
+                            </div>
+                            <div class="preview-blocks">
+                                <div class="block" style="background: #059669;"></div>
+                                <div class="block"></div>
+                                <div class="block"></div>
+                            </div>
+                            <div class="preview-footer">
+                                <div class="footer-btn" style="background: #059669;"></div>
+                                <div class="footer-btn"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-top">
+                            <h3>Analyst Edge</h3>
+                            <span class="card-badge" style="color: #059669; background: #ecfdf5;">Modern</span>
+                        </div>
+                        <p>Dashboard-inspired layout with charts and metrics to showcase data expertise.</p>
+                        <div class="tags">
+                            <span>Data</span>
+                            <span>Dashboard</span>
+                            <span>Analytics</span>
+                        </div>
+                        <div class="card-stats">
+                            <span class="rating">⭐ 4.6</span>
+                            <span class="usage">(4.2K)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigation-footer">
+                <button class="btn-ghost" onclick="goPage('rolePage')">← Back</button>
+                <button id="customizeBtn" class="btn-primary" onclick="customizeTemplate()" disabled>Customize Template
+                    →</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CO1: HTML Document Structure - Page 4: Portfolio Editor -->
+    <!-- CO5: Advanced Web Development - Single Page Application Architecture -->
+    <section id="editorPage" class="page">
+        <div class="editor-shell">
+            <!-- CO2: Semantic & Structured Content - Semantic header element -->
+            <header class="editor-header">
+                <div class="header-left">
+                    <button class="btn-back" onclick="goPage('templatePage')">← Back</button>
+                    <div class="logo-sm">
+                        <div class="logo-icon-sm">⚡</div>
+                        <span class="logo-text-sm">ProfileCraft</span>
+                    </div>
+                    <div class="editing-status">
+                        <span class="status-dot"></span>
+                        Editing: <span id="currentTemplateName">Midnight Minimal</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon-label" id="isPreviewBtn"><span class="icon">👁️</span> Preview</button>
+                    <button class="btn-icon-label" id="isSaveBtn"><span class="icon">💾</span> Save</button>
+                    <button class="btn-icon-label" id="isDownloadBtn"><span class="icon">⬇️</span> Download</button>
+                    <button class="btn-publish">🚀 Publish</button>
+                </div>
+            </header>
+
+            <div class="editor-main">
+                <!-- CO2: Semantic & Structured Content - Semantic aside element for sidebar -->
+                <aside class="editor-sidebar">
+                    <nav class="sidebar-nav">
+                        <button class="nav-item active" onclick="switchEditorTab('personal')">
+                            <span class="icon">👤</span> Personal
+                        </button>
+                        <button class="nav-item" onclick="switchEditorTab('skills')">
+                            <span class="icon">⚡</span> Skills
+                        </button>
+                        <button class="nav-item" onclick="switchEditorTab('projects')">
+                            <span class="icon">📁</span> Projects
+                        </button>
+                        <button class="nav-item" onclick="switchEditorTab('experience')">
+                            <span class="icon">💼</span> Experience
+                        </button>
+                        <button class="nav-item" onclick="switchEditorTab('education')">
+                            <span class="icon">🎓</span> Education
+                        </button>
+                        <button class="nav-item" onclick="switchEditorTab('communicate')">
+                            <span class="icon">💬</span> Communicate
+                        </button>
+                    </nav>
+
+                    <div class="sidebar-content">
+                        <!-- CO2: HTML Forms & Input Handling - Personal Info Tab -->
+                        <div id="tab-personal" class="tab-pane active">
+                            <h3>Personal Info</h3>
+                            <div class="input-group">
+                                <label>Full Name</label>
+                                <input id="name" placeholder="Alex Johnson" oninput="updatePreview()">
+                            </div>
+                            <div class="input-group">
+                                <label>Professional Title</label>
+                                <input id="title" placeholder="Full Stack Developer" oninput="updatePreview()">
+                            </div>
+                            <div class="input-group">
+                                <label>Location</label>
+                                <input id="location" placeholder="San Francisco, CA" oninput="updatePreview()">
+                            </div>
+                            <div class="input-group">
+                                <label>Bio / About Me</label>
+                                <textarea id="bio" placeholder="Passionate developer with 4+ years of experience..."
+                                    oninput="updatePreview()"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- CO2: HTML Forms - Communication fields (email, phone, URLs) -->
+                        <!-- CO5: Forms & API Integration - URL and email input types -->
+                        <div id="tab-communicate" class="tab-pane">
+                            <h3>Communicate</h3>
+                            <div class="input-group">
+                                <label>Email Address</label>
+                                <input id="email-input" type="email" placeholder="alex@example.com"
+                                    oninput="updatePreview()">
+                            </div>
+                            <div class="input-group">
+                                <label>Contact Number</label>
+                                <input id="phone-input" type="tel" placeholder="+1 (555) 000-0000"
+                                    oninput="updatePreview()">
+                            </div>
+                            <div id="github-group" class="input-group">
+                                <label>GitHub URL</label>
+                                <input id="github-input" type="url" placeholder="https://github.com/..."
+                                    oninput="updatePreview()">
+                            </div>
+                            <div id="linkedin-group" class="input-group">
+                                <label>LinkedIn URL</label>
+                                <input id="linkedin-input" type="url" placeholder="https://linkedin.com/in/..."
+                                    oninput="updatePreview()">
+                            </div>
+                        </div>
+
+                        <!-- CO2: HTML Forms - Skills input with comma-separated values -->
+                        <div id="tab-skills" class="tab-pane">
+                            <h3>Skills</h3>
+                            <div class="input-group">
+                                <label>Skills (comma separated)</label>
+                                <input id="skills" placeholder="React, TypeScript, Node.js, PostgreSQL"
+                                    oninput="updatePreview()">
+                            </div>
+                        </div>
+
+                        <!-- CO4: DOM Manipulation - Dynamically injected project cards -->
+                        <div id="tab-projects" class="tab-pane">
+                            <h3>Projects</h3>
+                            <div id="projects-container">
+                            </div>
+                            <button class="btn-add-project" onclick="addProject()">
+                                <span class="plus">+</span> Add Project
+                            </button>
+                        </div>
+
+                        <!-- CO4: DOM Manipulation - Dynamically injected experience cards -->
+                        <div id="tab-experience" class="tab-pane">
+                            <h3>Experience</h3>
+                            <div id="experience-container">
+                            </div>
+                            <button class="btn-add-project" onclick="addExperience()">
+                                <span class="plus">+</span> Add Experience
+                            </button>
+                        </div>
+
+                        <!-- CO4: DOM Manipulation - Dynamically injected education cards -->
+                        <div id="tab-education" class="tab-pane">
+                            <h3>Education</h3>
+                            <div id="education-container">
+                            </div>
+                            <button class="btn-add-project" onclick="addEducation()">
+                                <span class="plus">+</span> Add Education
+                            </button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- CO2: Semantic & Structured Content - Semantic main element -->
+                <!-- CO4: DOM Manipulation - Live preview panel updated via JavaScript -->
+                <main class="editor-preview">
+                    <div class="preview-canvas dark-theme" id="preview">
+                        <div class="portfolio-header">
+                            <div class="avatar-circle">AJ</div>
+                            <h1 id="p-name">Alex Johnson</h1>
+                            <h3 id="p-title">Full Stack Developer</h3>
+                            <p id="p-bio">Passionate developer with 4+ years of experience building scalable web
+                                applications. I love turning complex problems into elegant, user-friendly solutions.</p>
+                            <!-- CO4: DOM Manipulation - Social SVG icons injected dynamically -->
+                            <div class="social-links">
+                            </div>
+                        </div>
+
+                        <div class="portfolio-section">
+                            <h2 class="section-title">⚡ Skills</h2>
+                            <div class="skills-chips" id="p-skills">
+                                <span class="chip">React</span>
+                                <span class="chip">TypeScript</span>
+                                <span class="chip">Node.js</span>
+                                <span class="chip">PostgreSQL</span>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-section">
+                            <h2 class="section-title">📁 Projects</h2>
+                            <div class="project-list" id="p-projects">
+                                <div class="project-item">
+                                    <div class="project-header">
+                                        <h4>E-Commerce Platform</h4>
+                                        <span class="external-link">↗️</span>
+                                    </div>
+                                    <p>Built a full-stack e-commerce app with real-time inventory.</p>
+                                    <div class="project-tags">
+                                        <span>React</span>
+                                        <span>Node.js</span>
+                                        <span>MongoDB</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-section">
+                            <h2 class="section-title">💼 Experience</h2>
+                            <div id="p-experience" class="content-text">
+                                <p>Senior Developer at TechCorp (2022 - Present)</p>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-section">
+                            <h2 class="section-title">🎓 Education</h2>
+                            <div id="p-education" class="content-text">
+                                <p>B.S. Computer Science - UC Berkeley (2020)</p>
+                            </div>
+                        </div>
+
+                        <footer class="portfolio-footer">
+                            <!-- CO2: Semantic & Structured Content - Footer with social links -->
+                            <div id="p-social-links" class="social-links">
+                            </div>
+                            <p id="p-phone" style="margin-bottom: 4px; color: #94a3b8; font-size: 14px;"></p>
+                            <p id="p-email">alex@example.com</p>
+                            <p class="branding">Built with ProfileCraft ⚡</p>
+                        </footer>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CO3: JavaScript Programming Essentials - External JS file -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
